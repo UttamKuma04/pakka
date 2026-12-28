@@ -1,0 +1,305 @@
+{
+  "_id": "call-V1",
+  "lang": "hinglish",
+  "human": null,
+  "models": {
+    "reader": "jev-1.16.0",
+    "talker": "sarvam-105b-conversations",
+    "thinker": "claude-haiku-5-5"
+  },
+  "reason": "Moved to tomorrow, 4 to 6 in the evening: asked for \"Come sometime after lunch, maybe\"; closest free slot, said yes (pressed 1)",
+  "result": "moved",
+  "status": "finished",
+  "attempt": 1,
+  "purpose": "reminder",
+  "customer": "Meena Joshi",
+  "readings": [
+    {
+      "by": "jev",
+      "ms": 273,
+      "read": {
+        "time": {
+          "day": null,
+          "quote": "Come sometime after lunch, maybe",
+          "windows": [
+            14,
+            16
+          ]
+        },
+        "answer": "none",
+        "danger": null,
+        "problem": null,
+        "landmark": null,
+        "question": null,
+        "commitment": "soft",
+        "do_not_call": null,
+        "visit_intent": "change_time"
+      },
+      "sure": 0.99,
+      "turn": 2
+    },
+    {
+      "by": "haiku",
+      "ms": 1997,
+      "read": {
+        "time": null,
+        "answer": "none",
+        "danger": null,
+        "problem": {
+          "quote": "The AC is not cooling at all",
+          "value": "AC not cooling"
+        },
+        "landmark": null,
+        "question": null,
+        "commitment": "none",
+        "do_not_call": null,
+        "visit_intent": "none"
+      },
+      "sure": null,
+      "turn": 4
+    },
+    {
+      "by": "haiku",
+      "ms": 2434,
+      "read": {
+        "time": null,
+        "answer": "none",
+        "danger": null,
+        "problem": null,
+        "landmark": {
+          "quote": "Next to the State Bank ATM",
+          "value": "State Bank ATM"
+        },
+        "question": null,
+        "commitment": "none",
+        "do_not_call": null,
+        "visit_intent": "none"
+      },
+      "sure": null,
+      "turn": 5
+    }
+  ],
+  "visit_id": "V1",
+  "appliance": "ac",
+  "decisions": [
+    {
+      "at": "2026-12-28T17:21:45.896937+00:00",
+      "step": "offer",
+      "text": "Held tomorrow, 4 to 6 in the evening: the closest free time for this repair",
+      "turn": 2
+    },
+    {
+      "at": "2026-12-28T17:21:52.568528+00:00",
+      "step": "read_again",
+      "text": "A second reading of the whole call agrees: move the visit",
+      "turn": 5
+    },
+    {
+      "at": "2026-12-28T17:21:52.581406+00:00",
+      "step": "commit",
+      "text": "Moved to tomorrow, 4 to 6 in the evening: asked for \"Come sometime after lunch, maybe\"; closest free slot, said yes (pressed 1)",
+      "turn": 5
+    }
+  ],
+  "extracted": {
+    "wish": {
+      "day": null,
+      "quote": "Come sometime after lunch, maybe",
+      "outside": false,
+      "windows": [
+        14,
+        16
+      ]
+    },
+    "problem": "AC not cooling",
+    "landmark": "State Bank ATM",
+    "preferred_time": "tomorrow, 4 to 6 in the evening",
+    "last_understanding": {
+      "time": null,
+      "answer": "none",
+      "danger": null,
+      "problem": null,
+      "landmark": {
+        "quote": "Next to the State Bank ATM",
+        "value": "State Bank ATM"
+      },
+      "language": "en",
+      "question": null,
+      "appliance": null,
+      "commitment": "none",
+      "do_not_call": null,
+      "visit_intent": "none"
+    }
+  },
+  "statements": [
+    {
+      "id": 1,
+      "text": "Wants 2 to 4 or 4 to 6",
+      "turn": 2,
+      "quote": "Come sometime after lunch, maybe",
+      "topic": "time",
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "text": "Takes tomorrow, 4 to 6 in the evening",
+      "turn": 3,
+      "quote": "pressed 1",
+      "topic": "visit",
+      "status": "active"
+    },
+    {
+      "id": 3,
+      "text": "AC not cooling",
+      "turn": 4,
+      "quote": "The AC is not cooling at all",
+      "topic": "problem",
+      "status": "active"
+    },
+    {
+      "id": 4,
+      "text": "State Bank ATM",
+      "turn": 5,
+      "quote": "Next to the State Bank ATM",
+      "topic": "landmark",
+      "status": "active"
+    }
+  ],
+  "transcript": [
+    {
+      "at": "2026-12-28T17:21:45.581866+00:00",
+      "by": "code",
+      "who": "pakka",
+      "text": "Namaste Meena ji. Yeh Sahaj Home Repair ki taraf se ek automated call hai, aur aapki baatein likhkar rakhi jaati hain. AC repair ke liye hamare technician kal subah 10 se 12 baje ke beech aapke yahan aayenge. Kal ki visit confirm karne ke liye 1 dabaiye, cancel karne ke liye 2, aur samay badalne ke liye 3. Aap chahein to bolkar bhi bata sakte hain.",
+      "turn": 1,
+      "channel": "call"
+    },
+    {
+      "at": "2026-12-28T17:21:45.609699+00:00",
+      "by": "speech",
+      "who": "customer",
+      "text": "Come sometime after lunch, maybe",
+      "turn": 2,
+      "channel": "call"
+    },
+    {
+      "at": "2026-12-28T17:21:45.754952+00:00",
+      "by": "sarvam",
+      "who": "pakka",
+      "text": "Ji, achha.",
+      "turn": 2,
+      "channel": "call"
+    },
+    {
+      "at": "2026-12-28T17:21:45.898729+00:00",
+      "by": "code",
+      "who": "pakka",
+      "text": "Hum aapke liye kal shaam 4 se 6 baje ka samay rakh sakte hain. Yeh samay lene ke liye 1 dabaiye, purana samay rakhne ke liye 2, aur kisi aur samay ke liye 3.",
+      "turn": 2,
+      "channel": "call"
+    },
+    {
+      "at": "2026-12-28T17:21:45.930996+00:00",
+      "by": "key",
+      "who": "customer",
+      "text": "[pressed 1: Take it]",
+      "turn": 3,
+      "channel": "call"
+    },
+    {
+      "at": "2026-12-28T17:21:45.936635+00:00",
+      "by": "code",
+      "who": "pakka",
+      "text": "Ho gaya. Kal shaam 4 se 6 baje ka samay ab aapka hai.",
+      "turn": 3,
+      "channel": "call"
+    },
+    {
+      "at": "2026-12-28T17:21:45.936668+00:00",
+      "by": "code",
+      "who": "pakka",
+      "text": "AC mein kya dikkat aa rahi hai?",
+      "turn": 3,
+      "channel": "call"
+    },
+    {
+      "at": "2026-12-28T17:21:45.963493+00:00",
+      "by": "speech",
+      "who": "customer",
+      "text": "The AC is not cooling at all",
+      "turn": 4,
+      "channel": "call"
+    },
+    {
+      "at": "2026-12-28T17:21:46.106198+00:00",
+      "by": "sarvam",
+      "who": "pakka",
+      "text": "Ji, samajh gaye.",
+      "turn": 4,
+      "channel": "call"
+    },
+    {
+      "at": "2026-12-28T17:21:48.145367+00:00",
+      "by": "code",
+      "who": "pakka",
+      "text": "Apne ghar ke paas ka koi landmark bata dijiye, taaki technician aasani se pahunch sakein.",
+      "turn": 4,
+      "channel": "call"
+    },
+    {
+      "at": "2026-12-28T17:21:48.145418+00:00",
+      "by": "code",
+      "who": "pakka",
+      "text": "Hum aapko WhatsApp par bhi ek message bhej rahe hain. Aap wahan apni location share kar sakte hain.",
+      "turn": 4,
+      "channel": "call"
+    },
+    {
+      "at": "2026-12-28T17:21:48.188903+00:00",
+      "by": "speech",
+      "who": "customer",
+      "text": "Next to the State Bank ATM",
+      "turn": 5,
+      "channel": "call"
+    },
+    {
+      "at": "2026-12-28T17:21:48.323888+00:00",
+      "by": "sarvam",
+      "who": "pakka",
+      "text": "Ji, achha.",
+      "turn": 5,
+      "channel": "call"
+    },
+    {
+      "at": "2026-12-28T17:21:50.627229+00:00",
+      "by": "code",
+      "who": "pakka",
+      "text": "Dhanyavaad, namaste.",
+      "turn": 5,
+      "channel": "call"
+    }
+  ],
+  "updated_at": "2026-12-28T17:21:52+00:00",
+  "resolved_by_human": null,
+  "sent_to_human": false,
+  "tasks": [],
+  "messages": [
+    {
+      "channel": "whatsapp",
+      "sender": "pakka",
+      "text": "Sahaj Home Repair: apni location yahan share kijiye, taaki technician aasani se pahunch sakein. Aap call par landmark bhi bata sakte hain.",
+      "status": "sent",
+      "answer": null,
+      "at": "2026-12-28 17:21:48.155000"
+    },
+    {
+      "channel": "whatsapp",
+      "sender": "pakka",
+      "text": "AC repair ki aapki visit ka naya samay: kal shaam 4 se 6 baje.",
+      "status": "sent",
+      "answer": null,
+      "at": "2026-12-28 17:21:52.601000"
+    }
+  ],
+  "disposition": null
+}
