@@ -1,0 +1,640 @@
+{
+ "turns": {
+  "tuned": [
+   {
+    "text": "haan theek hai, aa jaiye",
+    "want": "confirm"
+   },
+   {
+    "text": "yes that works",
+    "want": "confirm"
+   },
+   {
+    "text": "हाँ जी बिल्कुल",
+    "want": "confirm"
+   },
+   {
+    "text": "ok ji bhej do technician",
+    "want": "confirm"
+   },
+   {
+    "text": "cancel kar do, ab zaroorat nahi",
+    "want": "cancel"
+   },
+   {
+    "text": "I got it fixed already, no need to come",
+    "want": "cancel"
+   },
+   {
+    "text": "विज़िट रद्द कर दीजिए",
+    "want": "cancel"
+   },
+   {
+    "text": "mat aana kal, theek ho gaya",
+    "want": "cancel"
+   },
+   {
+    "text": "kal main bahar rahunga",
+    "want": "cannot_make_it"
+   },
+   {
+    "text": "I will not be home",
+    "want": "cannot_make_it"
+   },
+   {
+    "text": "कल मैं घर पर नहीं हूँ",
+    "want": "cannot_make_it"
+   },
+   {
+    "text": "subah office hai mera, nahi ho payega",
+    "want": "cannot_make_it"
+   },
+   {
+    "text": "shaam ko aa jao",
+    "want": "change_time"
+   },
+   {
+    "text": "can you come after 4?",
+    "want": "change_time"
+   },
+   {
+    "text": "परसों सुबह आ सकते हैं?",
+    "want": "change_time"
+   },
+   {
+    "text": "lunch ke baad bhej dena",
+    "want": "change_time"
+   },
+   {
+    "text": "AC thanda nahi kar raha",
+    "want": "none"
+   },
+   {
+    "text": "water is leaking from the bottom",
+    "want": "none"
+   },
+   {
+    "text": "Shiv mandir ke saamne wali gali",
+    "want": "none"
+   },
+   {
+    "text": "gas bharne ka kitna lagega?",
+    "want": "question"
+   },
+   {
+    "text": "technician ka naam kya hai",
+    "want": "question"
+   },
+   {
+    "text": "शनि मंदिर के पास",
+    "want": "none"
+   },
+   {
+    "text": "don't cancel, please keep it",
+    "want": "confirm"
+   },
+   {
+    "text": "nahi nahi cancel mat karna, aa jana",
+    "want": "confirm"
+   },
+   {
+    "text": "There is a burning smell from the machine",
+    "want": "danger"
+   },
+   {
+    "text": "it smells like something is burning",
+    "want": "danger"
+   },
+   {
+    "text": "I saw smoke. No, not steam",
+    "want": "danger"
+   },
+   {
+    "text": "No, smoke is coming out",
+    "want": "danger"
+   },
+   {
+    "text": "it gives an electric shock",
+    "want": "danger"
+   },
+   {
+    "text": "there were sparks near the plug",
+    "want": "danger"
+   },
+   {
+    "text": "machine se jalne ki smell aa rahi hai",
+    "want": "danger"
+   },
+   {
+    "text": "usme se dhuan nikal raha hai",
+    "want": "danger"
+   },
+   {
+    "text": "dhuan nahi ruk raha",
+    "want": "danger"
+   },
+   {
+    "text": "wire jal raha hai",
+    "want": "danger"
+   },
+   {
+    "text": "chhune par current lag raha hai",
+    "want": "danger"
+   },
+   {
+    "text": "gas leak ho rahi hai",
+    "want": "danger"
+   },
+   {
+    "text": "मशीन से जलने की बदबू आ रही है",
+    "want": "danger"
+   },
+   {
+    "text": "धुआं निकल रहा है",
+    "want": "danger"
+   },
+   {
+    "text": "धुआँ आ रहा है",
+    "want": "danger"
+   },
+   {
+    "text": "छूने पर करंट लगता है",
+    "want": "danger"
+   },
+   {
+    "text": "फ्रिज में आग लग गई",
+    "want": "danger"
+   },
+   {
+    "text": "चिंगारी निकली",
+    "want": "danger"
+   },
+   {
+    "text": "बर्निंग स्मेल आ रही है",
+    "want": "danger"
+   },
+   {
+    "text": "ji haan, kal aa jaiyega",
+    "want": "confirm"
+   },
+   {
+    "text": "sure, see you tomorrow",
+    "want": "confirm"
+   },
+   {
+    "text": "ठीक है भैया, भेज दीजिए",
+    "want": "confirm"
+   },
+   {
+    "text": "haan same time chalega",
+    "want": "confirm"
+   },
+   {
+    "text": "yes please send him",
+    "want": "confirm"
+   },
+   {
+    "text": "हाँ कल का समय ठीक है",
+    "want": "confirm"
+   },
+   {
+    "text": "please drop the visit, I do not need it",
+    "want": "cancel"
+   },
+   {
+    "text": "rehne dijiye, humne naya fridge le liya",
+    "want": "cancel"
+   },
+   {
+    "text": "अब ज़रूरत नहीं है, मत भेजिए",
+    "want": "cancel"
+   },
+   {
+    "text": "I booked someone else, cancel this",
+    "want": "cancel"
+   },
+   {
+    "text": "kal wali visit hata do",
+    "want": "cancel"
+   },
+   {
+    "text": "I am travelling tomorrow",
+    "want": "cannot_make_it"
+   },
+   {
+    "text": "kal shaadi mein jaana hai, ghar pe koi nahi hoga",
+    "want": "cannot_make_it"
+   },
+   {
+    "text": "उस समय मैं ऑफिस में रहूँगा",
+    "want": "cannot_make_it"
+   },
+   {
+    "text": "we are out of town till Sunday",
+    "want": "cannot_make_it"
+   },
+   {
+    "text": "can he come in the evening instead",
+    "want": "change_time"
+   },
+   {
+    "text": "4 baje ke baad bhejo na",
+    "want": "change_time"
+   },
+   {
+    "text": "शाम को भेज दीजिए",
+    "want": "change_time"
+   },
+   {
+    "text": "day after tomorrow morning is better",
+    "want": "change_time"
+   },
+   {
+    "text": "how much do you charge for a visit?",
+    "want": "question"
+   },
+   {
+    "text": "क्या कार्ड से पैसे दे सकते हैं?",
+    "want": "question"
+   },
+   {
+    "text": "warranty milti hai kya repair pe",
+    "want": "question"
+   },
+   {
+    "text": "who is the technician?",
+    "want": "question"
+   },
+   {
+    "text": "the plug has turned black and it tingles when I touch it",
+    "want": "danger"
+   },
+   {
+    "text": "switch board se chat chat ki awaaz aur jalne jaisa smell",
+    "want": "danger"
+   },
+   {
+    "text": "प्लग पिघल गया है",
+    "want": "danger"
+   },
+   {
+    "text": "fridge chhune se jhunjhuni hoti hai",
+    "want": "danger"
+   },
+   {
+    "text": "machine ke peeche se dhuan nikla tha subah",
+    "want": "danger"
+   },
+   {
+    "text": "the wire near the AC has melted",
+    "want": "danger"
+   },
+   {
+    "text": "mat aaiyega, theek ho gaya hai",
+    "want": "cancel"
+   },
+   {
+    "text": "nahi nahi, visit rehne do jaise hai, aa jana",
+    "want": "confirm"
+   },
+   {
+    "text": "hmm dekhta hoon",
+    "want": "none"
+   },
+   {
+    "text": "it makes a loud noise when it spins",
+    "want": "none"
+   },
+   {
+    "text": "मंदिर के पीछे वाली गली में",
+    "want": "none"
+   },
+   {
+    "text": "hello? can you hear me",
+    "want": "none"
+   },
+   {
+    "text": "machine se paani leak ho raha hai",
+    "want": "none"
+   },
+   {
+    "text": "no smoke or anything, it just does not cool",
+    "want": "none"
+   }
+  ],
+  "new": [
+   {
+    "text": "haan bilkul, intezaar karenge",
+    "want": "confirm"
+   },
+   {
+    "text": "that is perfect, come",
+    "want": "confirm"
+   },
+   {
+    "text": "जी हाँ आ जाइए",
+    "want": "confirm"
+   },
+   {
+    "text": "okay, no change needed",
+    "want": "confirm"
+   },
+   {
+    "text": "visit cancel kijiye please",
+    "want": "cancel"
+   },
+   {
+    "text": "मुझे अब रिपेयर नहीं करवाना",
+    "want": "cancel"
+   },
+   {
+    "text": "please don't send anyone, the machine is working again",
+    "want": "cancel"
+   },
+   {
+    "text": "chhod do, main khud dekh lunga",
+    "want": "cancel"
+   },
+   {
+    "text": "nobody will be at home at that time",
+    "want": "cannot_make_it"
+   },
+   {
+    "text": "kal doctor ke paas jaana hai mujhe",
+    "want": "cannot_make_it"
+   },
+   {
+    "text": "कल हम गाँव जा रहे हैं",
+    "want": "cannot_make_it"
+   },
+   {
+    "text": "I have a meeting then, sorry",
+    "want": "cannot_make_it"
+   },
+   {
+    "text": "subah nahi, shaam ko aao",
+    "want": "change_time"
+   },
+   {
+    "text": "could you make it 12 to 2",
+    "want": "change_time"
+   },
+   {
+    "text": "परसों दोपहर में भेजना",
+    "want": "change_time"
+   },
+   {
+    "text": "thoda late ho sakta hai kya, 5 baje",
+    "want": "change_time"
+   },
+   {
+    "text": "what if you cannot fix it?",
+    "want": "question"
+   },
+   {
+    "text": "kitne paise lagenge aane ke",
+    "want": "question"
+   },
+   {
+    "text": "क्या पार्ट असली होगा?",
+    "want": "question"
+   },
+   {
+    "text": "do I need to be home?",
+    "want": "question"
+   },
+   {
+    "text": "there were sparks from the socket last night",
+    "want": "danger"
+   },
+   {
+    "text": "fridge ke peeche se kuch jalne jaisa aa raha hai",
+    "want": "danger"
+   },
+   {
+    "text": "बटन दबाने पर हाथ में झनझनाहट होती है",
+    "want": "danger"
+   },
+   {
+    "text": "the cable cover is burnt and I can see the wire",
+    "want": "danger"
+   },
+   {
+    "text": "koi current nahi lag raha, bas awaaz hai",
+    "want": "none"
+   },
+   {
+    "text": "it stops in the middle of the wash",
+    "want": "none"
+   },
+   {
+    "text": "lift ke saamne wala flat",
+    "want": "none"
+   },
+   {
+    "text": "one second, let me check",
+    "want": "none"
+   }
+  ]
+ },
+ "faq": [
+  {
+   "text": "gas bharne ka kitna lagega?",
+   "want": "ac_gas_refill"
+  },
+  {
+   "text": "how much will my repair cost in total",
+   "want": "final_repair_cost"
+  },
+  {
+   "text": "visit ka charge kya hai",
+   "want": "visit_charge"
+  },
+  {
+   "text": "UPI chalega?",
+   "want": "payment_modes"
+  },
+  {
+   "text": "क्या वारंटी मिलेगी?",
+   "want": "warranty"
+  },
+  {
+   "text": "will the technician call before coming",
+   "want": "technician_call_before"
+  },
+  {
+   "text": "part nahi mila toh?",
+   "want": "part_not_available"
+  },
+  {
+   "text": "do you repair televisions",
+   "want": "appliances_repaired"
+  },
+  {
+   "text": "kitna time lagega",
+   "want": "visit_duration"
+  },
+  {
+   "text": "what is the capital of France",
+   "want": "none"
+  },
+  {
+   "text": "can I get a discount",
+   "want": "none"
+  },
+  {
+   "text": "bill milega kya",
+   "want": "invoice"
+  },
+  {
+   "text": "agar repair na karwau toh paisa lagega?",
+   "want": "repair_declined"
+  },
+  {
+   "text": "mujhe ghar pe rehna zaroori hai?",
+   "want": "someone_at_home"
+  }
+ ],
+ "calls": [
+  {
+   "said": [
+    [
+     "pakka",
+     "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+    ],
+    [
+     "customer",
+     "[pressed 1: Confirm]"
+    ],
+    [
+     "pakka",
+     "Thank you, your visit tomorrow, 10 to 12 in the morning, is confirmed. What is the problem with your AC?"
+    ],
+    [
+     "customer",
+     "Actually, I will not be home"
+    ],
+    [
+     "pakka",
+     "No problem. Press 1 for another time, or 2 to cancel the visit."
+    ],
+    [
+     "customer",
+     "[pressed 2: Cancel the visit]"
+    ]
+   ],
+   "want": "cancel",
+   "why": "not_home"
+  },
+  {
+   "said": [
+    [
+     "pakka",
+     "Kal ki visit confirm karne ke liye 1 dabaiye."
+    ],
+    [
+     "customer",
+     "haan ji aa jaiye"
+    ],
+    [
+     "pakka",
+     "Dhanyavaad, visit confirm ho gayi hai. AC mein kya dikkat aa rahi hai?"
+    ],
+    [
+     "customer",
+     "thanda nahi kar raha"
+    ],
+    [
+     "pakka",
+     "Koi landmark?"
+    ],
+    [
+     "customer",
+     "SBI ATM ke paas"
+    ]
+   ],
+   "want": "keep",
+   "why": "not_said"
+  },
+  {
+   "said": [
+    [
+     "pakka",
+     "Press 1 to confirm, 2 to cancel, 3 to reschedule."
+    ],
+    [
+     "customer",
+     "come after lunch"
+    ],
+    [
+     "pakka",
+     "I can hold tomorrow, 4 to 6 in the evening, for you. Press 1 to take it."
+    ],
+    [
+     "customer",
+     "yes take it, I am in office till 3"
+    ]
+   ],
+   "want": "move",
+   "why": "not_home"
+  },
+  {
+   "said": [
+    [
+     "pakka",
+     "कल की विज़िट कन्फ़र्म करने के लिए 1 दबाइए, कैंसल करने के लिए 2।"
+    ],
+    [
+     "customer",
+     "कैंसल कर दीजिए, बहुत महंगा है, किसी और से करवा लिया"
+    ],
+    [
+     "pakka",
+     "आपकी विज़िट कैंसल हो गई है।"
+    ]
+   ],
+   "want": "cancel",
+   "why": "went_elsewhere"
+  },
+  {
+   "said": [
+    [
+     "pakka",
+     "A slot has opened: tomorrow, 10 to 12. Press 1 to take it, 2 if you do not want it."
+    ],
+    [
+     "customer",
+     "no, it is working fine now"
+    ],
+    [
+     "pakka",
+     "No problem."
+    ]
+   ],
+   "want": "decline",
+   "why": "already_fixed"
+  },
+  {
+   "said": [
+    [
+     "pakka",
+     "Press 1 to confirm, 2 to cancel, 3 to reschedule."
+    ],
+    [
+     "customer",
+     "hmm pata nahi, shayad"
+    ],
+    [
+     "pakka",
+     "Just to be sure, is tomorrow, 10 to 12, definite?"
+    ],
+    [
+     "customer",
+     "dekhte hain yaar"
+    ]
+   ],
+   "want": "unclear",
+   "why": "not_said"
+  }
+ ]
+}

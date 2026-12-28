@@ -1,0 +1,202 @@
+[
+  {
+    "id": "visit_charge",
+    "question": "What is the visit charge? Visiting fee kitni hai? Technician ke aane ka charge? विज़िट चार्ज कितना है?",
+    "answer_en": "The visit charge is 299 rupees, and it is adjusted in the final bill if you go ahead with the repair.",
+    "answer_hi": "विज़िट चार्ज 299 रुपये है। रिपेयर करवाने पर यह फ़ाइनल बिल में एडजस्ट हो जाता है।",
+    "answer_hinglish": "Visit charge 299 rupaye hai. Repair karwane par yeh final bill mein adjust ho jata hai.",
+    "needs_human": false
+  },
+  {
+    "id": "final_repair_cost",
+    "question": "How much will the repair cost? What will the total bill be? Repair ka kitna kharcha aayega? Kitne paise lagenge? रिपेयर में कितना खर्चा आएगा?",
+    "answer_en": "I do not know the final cost until the technician sees the appliance. The visit charge is 299 rupees, and a person from our team will call to explain the rest.",
+    "answer_hi": "टेक्नीशियन के देखने से पहले फ़ाइनल खर्च नहीं बताया जा सकता। विज़िट चार्ज 299 रुपये है, और बाकी जानकारी के लिए हमारी टीम से कोई आपको कॉल करेगा।",
+    "answer_hinglish": "Technician ke dekhne se pehle final kharcha nahi bataya ja sakta. Visit charge 299 rupaye hai, aur baaki jaankari ke liye hamari team se koi aapko call karega.",
+    "needs_human": true
+  },
+  {
+    "id": "ac_gas_refill",
+    "question": "What is the price of AC gas refill? AC mein gas bharne ka rate? एसी में गैस भरवाने का कितना लगेगा?",
+    "answer_en": "AC gas refill starts from 2499 rupees. The technician tells you the exact price before starting.",
+    "answer_hi": "एसी गैस रिफ़िल 2499 रुपये से शुरू है। सही कीमत टेक्नीशियन काम शुरू करने से पहले बताएँगे।",
+    "answer_hinglish": "AC gas refill 2499 rupaye se shuru hai. Sahi keemat technician kaam shuru karne se pehle batayenge.",
+    "needs_human": false
+  },
+  {
+    "id": "ac_deep_service",
+    "question": "What is the price of AC deep service or cleaning? AC service ka rate kya hai? एसी की सर्विस कितने की है?",
+    "answer_en": "AC deep service starts from 799 rupees. The technician tells you the exact price before starting.",
+    "answer_hi": "एसी डीप सर्विस 799 रुपये से शुरू है। सही कीमत टेक्नीशियन काम शुरू करने से पहले बताएँगे।",
+    "answer_hinglish": "AC deep service 799 rupaye se shuru hai. Sahi keemat technician kaam shuru karne se pehle batayenge.",
+    "needs_human": false
+  },
+  {
+    "id": "fridge_thermostat",
+    "question": "What does it cost to change a fridge thermostat? Fridge ka thermostat badalne ka rate? फ्रिज का थर्मोस्टेट बदलने का कितना लगेगा?",
+    "answer_en": "Fridge thermostat replacement starts from 1199 rupees. The technician tells you the exact price before starting.",
+    "answer_hi": "फ़्रिज का थर्मोस्टेट बदलना 1199 रुपये से शुरू है। सही कीमत टेक्नीशियन काम शुरू करने से पहले बताएँगे।",
+    "answer_hinglish": "Fridge ka thermostat badalna 1199 rupaye se shuru hai. Sahi keemat technician kaam shuru karne se pehle batayenge.",
+    "needs_human": false
+  },
+  {
+    "id": "washing_machine_belt",
+    "question": "What does a washing machine belt cost? Washing machine ka belt badalne ka rate? वॉशिंग मशीन की बेल्ट कितने की है?",
+    "answer_en": "Washing machine belt replacement starts from 699 rupees. The technician tells you the exact price before starting.",
+    "answer_hi": "वॉशिंग मशीन की बेल्ट बदलना 699 रुपये से शुरू है। सही कीमत टेक्नीशियन काम शुरू करने से पहले बताएँगे।",
+    "answer_hinglish": "Washing machine ki belt badalna 699 rupaye se shuru hai. Sahi keemat technician kaam shuru karne se pehle batayenge.",
+    "needs_human": false
+  },
+  {
+    "id": "washing_machine_drum",
+    "question": "What does washing machine drum repair cost? Drum theek karne ka rate? वॉशिंग मशीन के ड्रम की रिपेयर कितने की है?",
+    "answer_en": "Washing machine drum repair starts from 1899 rupees. The technician tells you the exact price before starting.",
+    "answer_hi": "वॉशिंग मशीन के ड्रम की रिपेयर 1899 रुपये से शुरू है। सही कीमत टेक्नीशियन काम शुरू करने से पहले बताएँगे।",
+    "answer_hinglish": "Washing machine drum repair 1899 rupaye se shuru hai. Sahi keemat technician kaam shuru karne se pehle batayenge.",
+    "needs_human": false
+  },
+  {
+    "id": "microwave_magnetron",
+    "question": "What does a microwave magnetron cost? Microwave garam nahi karta, magnetron ka rate? माइक्रोवेव का मैग्नेट्रॉन कितने का है?",
+    "answer_en": "Microwave magnetron replacement starts from 1599 rupees. The technician tells you the exact price before starting.",
+    "answer_hi": "माइक्रोवेव का मैग्नेट्रॉन बदलना 1599 रुपये से शुरू है। सही कीमत टेक्नीशियन काम शुरू करने से पहले बताएँगे।",
+    "answer_hinglish": "Microwave ka magnetron badalna 1599 rupaye se shuru hai. Sahi keemat technician kaam shuru karne se pehle batayenge.",
+    "needs_human": false
+  },
+  {
+    "id": "warranty",
+    "question": "Is there a warranty on the repair? Repair ki guarantee ya warranty milti hai? रिपेयर पर वारंटी है?",
+    "answer_en": "Yes, our repair work has a 30 day warranty.",
+    "answer_hi": "जी हाँ, हमारे रिपेयर के काम पर 30 दिन की वारंटी है।",
+    "answer_hinglish": "Ji haan, hamare repair ke kaam par 30 din ki warranty hai.",
+    "needs_human": false
+  },
+  {
+    "id": "payment_modes",
+    "question": "How can I pay? Do you take UPI, card or cash? Payment kaise karein, UPI chalega? पेमेंट कैसे करना है?",
+    "answer_en": "You can pay by UPI, card or cash after the work is done.",
+    "answer_hi": "काम पूरा होने के बाद आप यूपीआई, कार्ड या कैश से पेमेंट कर सकते हैं।",
+    "answer_hinglish": "Kaam poora hone ke baad aap UPI, card ya cash se payment kar sakte hain.",
+    "needs_human": false
+  },
+  {
+    "id": "pay_in_advance",
+    "question": "Do I have to pay in advance? Advance dena padega? क्या एडवांस देना होगा?",
+    "answer_en": "No, there is nothing to pay in advance.",
+    "answer_hi": "जी नहीं, एडवांस में कुछ नहीं देना है।",
+    "answer_hinglish": "Ji nahi, advance mein kuch nahi dena hai.",
+    "needs_human": false
+  },
+  {
+    "id": "visit_duration",
+    "question": "How long does the visit take? Kitni der lagegi? Repair mein kitna time lagta hai? रिपेयर में कितना समय लगता है?",
+    "answer_en": "Most visits take about 45 minutes to an hour and a half.",
+    "answer_hi": "ज़्यादातर विज़िट में 45 मिनट से डेढ़ घंटा लगता है।",
+    "answer_hinglish": "Zyadatar visit mein 45 minute se dedh ghanta lagta hai.",
+    "needs_human": false
+  },
+  {
+    "id": "technician_id",
+    "question": "How do I know the technician is genuine? Technician ka ID card hoga? टेक्नीशियन का आईडी कार्ड होगा?",
+    "answer_en": "Every technician carries a Sahaj Home Repair photo ID card. Please check it at the door.",
+    "answer_hi": "हर टेक्नीशियन के पास सहज होम रिपेयर का फ़ोटो आईडी कार्ड होता है। दरवाज़े पर उसे ज़रूर देख लीजिए।",
+    "answer_hinglish": "Har technician ke paas Sahaj Home Repair ka photo ID card hota hai. Darwaze par use zaroor dekh lijiye.",
+    "needs_human": false
+  },
+  {
+    "id": "technician_call_before",
+    "question": "Will the technician call before coming? Technician aane se pehle call karega? क्या टेक्नीशियन आने से पहले फ़ोन करेंगे?",
+    "answer_en": "Yes, the technician calls about 30 minutes before arriving.",
+    "answer_hi": "जी हाँ, टेक्नीशियन पहुँचने से करीब 30 मिनट पहले फ़ोन करते हैं।",
+    "answer_hinglish": "Ji haan, technician pahunchne se kareeb 30 minute pehle phone karte hain.",
+    "needs_human": false
+  },
+  {
+    "id": "spare_parts",
+    "question": "Are the spare parts original? Parts original honge? Kya spare parts company ke hain? पार्ट्स असली होंगे?",
+    "answer_en": "We use original or brand approved parts, and the technician shows you the price before fitting anything.",
+    "answer_hi": "हम ओरिजिनल या ब्रांड से मान्य पार्ट्स लगाते हैं, और लगाने से पहले टेक्नीशियन कीमत बताते हैं।",
+    "answer_hinglish": "Hum original ya brand approved parts lagate hain, aur lagane se pehle technician keemat batate hain.",
+    "needs_human": false
+  },
+  {
+    "id": "part_not_available",
+    "question": "What if a part is not available the same day? Part nahi mila to kya hoga? पार्ट उसी दिन न मिले तो?",
+    "answer_en": "If a part is not with the technician, we order it and plan a second visit with no second visit charge.",
+    "answer_hi": "अगर पार्ट टेक्नीशियन के पास न हो, तो हम उसे मँगवाकर दूसरी विज़िट रखते हैं। दूसरी विज़िट का अलग चार्ज नहीं है।",
+    "answer_hinglish": "Agar part technician ke paas na ho, to hum use mangwakar doosri visit rakhte hain. Doosri visit ka alag charge nahi hai.",
+    "needs_human": false
+  },
+  {
+    "id": "areas_served",
+    "question": "Which areas do you serve? Aap kaun se area mein service dete ho? आप किन इलाकों में सर्विस देते हैं?",
+    "answer_en": "We serve all of Pune city and Pimpri Chinchwad.",
+    "answer_hi": "हम पूरे पुणे शहर और पिंपरी चिंचवड़ में सर्विस देते हैं।",
+    "answer_hinglish": "Hum poore Pune shehar aur Pimpri Chinchwad mein service dete hain.",
+    "needs_human": false
+  },
+  {
+    "id": "keep_ready",
+    "question": "What should I keep ready before the visit? Technician ke aane se pehle kya taiyaar rakhna hai? विज़िट से पहले क्या तैयार रखें?",
+    "answer_en": "Please clear the space around the appliance and keep the old bill or warranty card ready if you have it.",
+    "answer_hi": "कृपया मशीन के आसपास की जगह खाली रखिए, और पुराना बिल या वारंटी कार्ड हो तो पास रखिए।",
+    "answer_hinglish": "Kripya machine ke aaspaas ki jagah khaali rakhiye, aur purana bill ya warranty card ho to paas rakhiye.",
+    "needs_human": false
+  },
+  {
+    "id": "someone_at_home",
+    "question": "Does someone need to be at home? Ghar par kisi ka hona zaroori hai? क्या घर पर किसी का होना ज़रूरी है?",
+    "answer_en": "Yes, an adult needs to be at home during the visit. It does not have to be you.",
+    "answer_hi": "जी हाँ, विज़िट के समय घर पर कोई बड़ा व्यक्ति होना चाहिए। आपका खुद होना ज़रूरी नहीं है।",
+    "answer_hinglish": "Ji haan, visit ke samay ghar par koi bada vyakti hona chahiye. Aapka khud hona zaroori nahi hai.",
+    "needs_human": false
+  },
+  {
+    "id": "cancellation_policy",
+    "question": "Is there a cancellation fee? Cancel karne par paisa katega? What is the cancellation policy? कैंसल करने पर कोई चार्ज है?",
+    "answer_en": "There is no fee if you cancel or change the time before the technician leaves for your home.",
+    "answer_hi": "टेक्नीशियन के निकलने से पहले कैंसल करने या समय बदलने पर कोई चार्ज नहीं है।",
+    "answer_hinglish": "Technician ke nikalne se pehle cancel karne ya samay badalne par koi charge nahi hai.",
+    "needs_human": false
+  },
+  {
+    "id": "invoice",
+    "question": "Will I get a bill or GST invoice? Bill milega kya? क्या पक्का बिल मिलेगा?",
+    "answer_en": "Yes, you get a GST invoice on your phone after the work is done.",
+    "answer_hi": "जी हाँ, काम पूरा होने के बाद जीएसटी बिल आपके फ़ोन पर भेजा जाता है।",
+    "answer_hinglish": "Ji haan, kaam poora hone ke baad GST bill aapke phone par bheja jata hai.",
+    "needs_human": false
+  },
+  {
+    "id": "business_hours",
+    "question": "What are your working hours? Aap kitne baje tak khule ho? आपका काम का समय क्या है?",
+    "answer_en": "Our technicians visit between 10 in the morning and 6 in the evening.",
+    "answer_hi": "हमारे टेक्नीशियन सुबह 10 से शाम 6 बजे के बीच आते हैं।",
+    "answer_hinglish": "Hamare technician subah 10 se shaam 6 baje ke beech aate hain.",
+    "needs_human": false
+  },
+  {
+    "id": "appliances_repaired",
+    "question": "Which appliances do you repair? Aap kya kya theek karte ho? आप कौन सी मशीनें ठीक करते हैं?",
+    "answer_en": "We repair ACs, fridges, washing machines and microwaves, from all major brands.",
+    "answer_hi": "हम सभी बड़े ब्रांड के एसी, फ़्रिज, वॉशिंग मशीन और माइक्रोवेव ठीक करते हैं।",
+    "answer_hinglish": "Hum sabhi bade brand ke AC, fridge, washing machine aur microwave theek karte hain.",
+    "needs_human": false
+  },
+  {
+    "id": "repair_at_home",
+    "question": "Is the repair done at home or taken to a workshop? Machine workshop le jaoge kya? रिपेयर घर पर होगी?",
+    "answer_en": "Most repairs are done at your home. If the machine has to go to the workshop, the technician asks you first.",
+    "answer_hi": "ज़्यादातर रिपेयर घर पर ही होती है। मशीन वर्कशॉप ले जानी पड़े तो टेक्नीशियन पहले आपसे पूछेंगे।",
+    "answer_hinglish": "Zyadatar repair ghar par hi hoti hai. Machine workshop le jaani pade to technician pehle aapse poochenge.",
+    "needs_human": false
+  },
+  {
+    "id": "repair_declined",
+    "question": "What if I do not want the repair after the visit? Repair nahi karwaya to kitna dena hoga? रिपेयर न करवाऊँ तो?",
+    "answer_en": "That is fine. You pay only the 299 rupee visit charge.",
+    "answer_hi": "कोई बात नहीं। तब आपको सिर्फ़ 299 रुपये का विज़िट चार्ज देना होगा।",
+    "answer_hinglish": "Koi baat nahi. Tab aapko sirf 299 rupaye ka visit charge dena hoga.",
+    "needs_human": false
+  }
+]
