@@ -77,5 +77,8 @@ if [ ! -f /swapfile ]; then
   sudo mkswap /swapfile >/dev/null && sudo swapon /swapfile
   echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab >/dev/null
 fi
+# Swap is for building. Otherwise idle programs would be moved to disk, and the first call after a quiet hour would be slow.
+echo 'vm.swappiness=1' | sudo tee /etc/sysctl.d/90-pakka.conf >/dev/null
+sudo sysctl -q -p /etc/sysctl.d/90-pakka.conf
 REMOTE
 echo "Server ready. Next: deploy/deploy.sh $IP"
