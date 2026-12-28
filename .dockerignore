@@ -1,0 +1,12 @@
+# Nothing goes into the image unless it is named here, so .env cannot slip in.
+*
+!src
+!db
+!data
+!queries
+!web
+!pyproject.toml
+!uv.lock
+**/__pycache__
+**/.DS_Store
+**/.env*

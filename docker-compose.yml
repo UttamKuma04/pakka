@@ -1,0 +1,12 @@
+# Local databases only. The API runs with `uv run pakka-api`; deploy/ has the server version.
+services:
+  postgres:
+    image: pgvector/pgvector:pg17
+    environment: { POSTGRES_USER: pakka, POSTGRES_PASSWORD: pakka, POSTGRES_DB: pakka }
+    ports: ["127.0.0.1:55433:5432"]
+    volumes: ["pg:/var/lib/postgresql/data"]
+  mongo:
+    image: mongo:7
+    ports: ["127.0.0.1:57017:27017"]
+    volumes: ["mongo:/data/db"]
+volumes: { pg: {}, mongo: {} }
