@@ -1,0 +1,66 @@
+# The server. Only Caddy has open ports; the API and both databases are reachable only from inside.
+# deploy.sh provides SITE_HOST, POSTGRES_PASSWORD, API_KEY and the two files with keys.
+name: pakka
+
+x-common: &common
+  restart: unless-stopped
+  logging: { driver: json-file, options: { max-size: 10m, max-file: "3" } }
+
+services:
+  caddy:
+    <<: *common
+    image: caddy:2
+    ports: ["80:80", "443:443"]
+    environment: { SITE_HOST: "${SITE_HOST:?}" }
+    volumes: ["./Caddyfile:/etc/caddy/Caddyfile:ro", "caddy:/data"]
+    depends_on: { api: { condition: service_healthy } }
+
+  api:
+    <<: *common
+    build: { context: .., dockerfile: deploy/Dockerfile }
+    env_file: ["${KEYS_FILE:?}"]
+    environment:
+      DATABASE_URL: "postgresql://pakka:${POSTGRES_PASSWORD:?}@postgres:5432/pakka"
+      MONGO_URL: mongodb://mongo:27017
+      API_KEY: "${API_KEY:?}"
+      VOICE_AGENT_NAME: &voice pakka-voice-live # not the name used on a laptop, so the two never take each other's calls
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8000/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 60s
+    depends_on:
+      postgres: { condition: service_healthy }
+      mongo: { condition: service_healthy }
+
+  voice: # it calls LiveKit and the API; nothing calls it
+    <<: *common
+    build: ../voice
+    env_file: ["${VOICE_KEYS_FILE:?}"]
+    environment:
+      PAKKA_API_URL: http://api:8000
+      PAKKA_API_KEY: "${API_KEY:?}"
+      VOICE_AGENT_NAME: *voice
+    stop_grace_period: 60s # a running call may say its last line
+    depends_on: { api: { condition: service_healthy } }
+
+  postgres:
+    <<: *common
+    image: pgvector/pgvector:pg17
+    environment: { POSTGRES_USER: pakka, POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?}", POSTGRES_DB: pakka }
+    volumes: ["pg:/var/lib/postgresql/data"]
+    healthcheck: { test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "pakka"], interval: 5s, retries: 20 }
+
+  mongo:
+    <<: *common
+    image: mongo:7
+    command: ["--wiredTigerCacheSizeGB", "0.25"] # the server has 2 GB for everything
+    volumes: ["mongo:/data/db"]
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.runCommand({ping: 1}).ok"]
+      interval: 10s
+      timeout: 10s
+      retries: 10
+
+volumes: { pg: {}, mongo: {}, caddy: {} }

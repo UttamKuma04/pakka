@@ -1,0 +1,20 @@
+# HTTPS for the API. Caddy fetches and renews the certificate for SITE_HOST by itself.
+{$SITE_HOST} {
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options nosniff
+		-Server
+	}
+	@api path /health /api/*
+	handle @api {
+		request_body {
+			max_size 16KB
+		}
+		reverse_proxy api:8000 {
+			flush_interval -1 # send each line of a reply at once
+		}
+	}
+	handle {
+		respond 404
+	}
+}

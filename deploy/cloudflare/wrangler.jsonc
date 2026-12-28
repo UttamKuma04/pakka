@@ -1,0 +1,10 @@
+{
+  "name": "pakka",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": { "directory": "../../web", "run_worker_first": ["/api/*"] },
+  // Per visitor and Cloudflare location. The page polls the board, so this leaves room for a few open tabs.
+  "ratelimits": [{ "name": "VISITOR_LIMIT", "namespace_id": "7301", "simple": { "limit": 120, "period": 60 } }]
+  // Secrets, set with `wrangler secret put`: API_ORIGIN (https://<ip-with-dashes>.sslip.io) and API_KEY.
+}
