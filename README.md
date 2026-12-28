@@ -12,6 +12,7 @@ checks all of it against the board, then decides. So no model can book a slot, s
 
 | Look here | For |
 |---|---|
+| [Live page](https://pakka.storeos-storefront.workers.dev) | Try a call by keypad, text or microphone. Everybody shares one demo day; **Demo** resets it |
 | [Flow diagram](docs/flow.md) ([PDF](docs/flow.pdf)) | How one call moves through the agents |
 | [Results of the 8 test cases](results/cases.md) | Full conversations with the real models |
 | LangSmith traces: [successful](https://aws.smith.langchain.com/public/93778b54-5168-41b0-b1a2-bc38df109dab/r), [failed](https://aws.smith.langchain.com/public/9b636898-8eb4-459e-b99d-7886536d30b7/r), [the failed call goes on](https://aws.smith.langchain.com/public/3cbb0c93-e01c-4bee-a973-a2743f6a6607/r) | Whole calls, step by step |
